@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Grade 8 Supply List — Chuẩn bị lớp 8</title>
+<meta name="description" content="A checklist of the stationery to buy for grade 8, in English and Vietnamese.">
+
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Lớp 8">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#F1F4F9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1622" media="(prefers-color-scheme: dark)">
+
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="titles">
+      <h1>Grade 8 Supply List</h1>
+      <span class="subtitle" lang="vi">Chuẩn bị đồ dùng học tập lớp 8</span>
+    </div>
+
+    <div class="meter-row">
+      <div class="meter" role="progressbar" aria-label="Items bought" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="meter">
+        <div class="meter-fill" id="meterFill"></div>
+      </div>
+      <span class="meter-label" id="meterLabel"></span>
+    </div>
+
+    <div class="toolbar">
+      <div class="segment" role="group" aria-label="Filter items">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="todo" aria-pressed="false">To buy</button>
+        <button type="button" data-filter="done" aria-pressed="false">Bought</button>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn" id="btnBackup">Save backup</button>
+        <button type="button" class="btn" id="btnRestore">Restore</button>
+        <button type="button" class="btn btn-quiet" id="btnReset">Reset list</button>
+        <input type="file" id="fileInput" accept=".json,application/json" hidden>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="board" id="board"></div>
+
+  <div class="board-foot">
+    <button type="button" class="btn" id="btnAddCategory">+ New category</button>
+  </div>
+
+  <section class="colophon">
+    <h2>About your saved list</h2>
+    <p>
+      Every tick and edit saves into <strong>this iPad</strong> the moment you make it — close Safari,
+      come back next week, and the list is exactly where you left it.
+    </p>
+    <p id="installHint" class="install-hint" hidden>
+      <strong>One thing to do first:</strong> tap the Share button, then
+      <strong>Add to Home Screen</strong>. Safari clears saved data for websites you haven't
+      opened in 7 days, but home-screen apps are exempt — so this one step is what keeps your
+      list from disappearing over a school holiday.
+    </p>
+    <p>
+      <strong>Save backup</strong> writes the whole list to a file in your Files app.
+      <strong>Restore</strong> reads one back. Worth doing once before a big shopping trip.
+    </p>
+    <p class="save-state" id="saveState"></p>
+  </section>
+</main>
+
+<div class="status" id="status" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

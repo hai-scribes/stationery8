@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Grade 8 supply list">
+  <defs>
+    <pattern id="oly" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="4"/>
+    </pattern>
+    <clipPath id="round">
+      <rect width="512" height="512" rx="112" ry="112"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="512" height="512" fill="#1B3A6B"/>
+    <rect width="512" height="512" fill="url(#oly)"/>
+  </g>
+  <path d="M140 268 L222 350 L372 168"
+        fill="none" stroke="#FFFFFF" stroke-width="52"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
